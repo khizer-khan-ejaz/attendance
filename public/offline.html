@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Offline — Skyper Business Solutions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:"Plus Jakarta Sans",system-ui,sans-serif;background:#eef1f6;min-height:100vh;
+  display:flex;align-items:center;justify-content:center;padding:24px;text-align:center;color:#0b1020;}
+.wrap{max-width:340px;}
+.icon{width:76px;height:76px;border-radius:22px;
+  background:linear-gradient(135deg,#1c3fae 0%,#2a56d6 45%,#2a9fd6 100%);
+  color:#fff;display:flex;align-items:center;justify-content:center;font-size:30px;
+  margin:0 auto 20px;box-shadow:0 8px 22px rgba(42,86,214,.30);}
+h1{font-size:20px;font-weight:800;letter-spacing:-.02em;margin-bottom:9px;}
+p{font-size:13.5px;color:#525a70;line-height:1.6;margin-bottom:22px;}
+button{padding:13px 28px;background:linear-gradient(135deg,#1c3fae 0%,#2a56d6 45%,#2a9fd6 100%);
+  color:#fff;border:0;border-radius:12px;font-family:inherit;font-size:14.5px;font-weight:700;cursor:pointer;
+  box-shadow:0 4px 12px rgba(42,86,214,.30);}
+.note{font-size:12px;color:#8a91a6;margin-top:18px;line-height:1.55;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="icon">&#9888;</div>
+  <h1>You're offline</h1>
+  <p>Skyper can't reach the server right now. Any attendance you marked while offline is saved on this device.</p>
+  <button onclick="location.reload()">Try again</button>
+  <div class="note">Queued punches sync automatically as soon as your connection returns.</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,8 @@
+{
+  "employee_id": "EMP1001",
+  "phone": "9876599999",
+  "designation": "Senior Backend Developer",
+  "designation_name": "Senior Backend Developer",
+  "manager_employee_id": "EMP1002",
+  "status": "active"
+}

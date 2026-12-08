@@ -1,0 +1,23 @@
+{
+  "employee_id": "EMP2001",
+  "name": "Rohan Mehta",
+  "email": "rohan.mehta@example.com",
+  "role": "employee",
+  "phone": "9876511111",
+
+  "department": "Information Technology",
+  "designation": "DevOps Engineer",
+  "joining_date": "2026-09-01",
+
+  "department_id": 1,
+  "designation_id": 1,
+  "location_id": 1,
+  "shift_id": 1,
+  "manager_id": 28,
+  "hr_id": 34,
+
+  "office_lat": 28.5355,
+  "office_lng": 77.3910,
+  "geo_radius": 300,
+  "geo_radius_check": true
+}
