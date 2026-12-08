@@ -33,3 +33,5 @@ Thumbs.db
 !/storage/framework/**/.gitkeep
 /storage/logs/*
 /old/vendor
+/README.md
+/old
